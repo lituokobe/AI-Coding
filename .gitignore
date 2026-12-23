@@ -1,0 +1,122 @@
+# ==========================================
+# 1. Python Basics
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# 2. Virtual Environments
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# ==========================================
+# 3. AI/ML Model Weights & Checkpoints
+# (Prevents pushing GBs of model files to GitHub)
+# ==========================================
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.pb
+*.tflite
+*.mlmodel
+*.coreml
+
+# ==========================================
+# 4. Datasets & Local Data
+# (Adjust 'data/' to your specific folder name)
+# ==========================================
+data/
+datasets/
+*.csv
+*.parquet
+*.arrow
+*.jsonl
+# Keep small config JSONs, ignore large data JSONs
+# !config.json
+
+# ==========================================
+# 5. Vector Databases & RAG Indexes
+# ==========================================
+*.faiss
+*.index
+chroma/
+*.sqlite3
+*.db
+
+# ==========================================
+# 6. Experiment Tracking & Logs
+# ==========================================
+# Weights & Biases
+wandb/
+# TensorBoard
+runs/
+logs/
+# MLflow
+mlruns/
+# Checkpoint directories
+checkpoints/
+outputs/
+
+# ==========================================
+# 7. HuggingFace / ModelScope Caches
+# ==========================================
+.cache/
+hub/
+modelscope/
+
+# ==========================================
+# 8. Jupyter Notebooks
+# ==========================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+# Optional: Ignore notebook outputs to keep repo clean
+# *.ipynb (Uncomment if you want to ignore ALL notebooks)
+
+# ==========================================
+# 9. Environment Variables & Secrets
+# ==========================================
+.env
+.env.local
+.env.*
+secrets.json
+credentials.json
+
+# ==========================================
+# 10. OS & IDE Files
+# ==========================================
+# Mac
+.DS_Store
+.AppleDouble
+._*
+# VS Code
+.vscode/
+# PyCharm / IntelliJ
+.idea/
+*.swp
+*.swo
